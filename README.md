@@ -110,6 +110,20 @@ infra/terraform.sh  what the script sources: Terraform's install and the state b
 tests/              the Terraform read without a Snowflake account
 ```
 
+## Permitted hours
+
+Development, builds, tests, licence scans, deployments and data refreshes run only outside weekdays
+7:00 AM to 5:00 PM in Chicago (America/Chicago, daylight saving included). Every job in this
+repository's workflows starts with the permitted-hours check from
+[utils](https://github.com/iamkevinstreet/utils#permitted-hours), which refuses a job that could
+still be running when those hours begin, with 15 minutes kept in reserve. Dependabot opens its
+weekly updates on Saturday at 6:00 AM, and the workflow that lands them runs at 09:17 UTC on
+weekdays, 3:17 or 4:17 AM in Chicago.
+
+What this does not control: GitHub may start a scheduled workflow late, which the check allows for;
+Dependabot opens a security update when an advisory appears, at any hour; CodeQL's scan is a
+security control and is left out; and nothing on GitHub stops a push.
+
 ## Testing
 
 ```bash
@@ -119,6 +133,36 @@ make test      # 8 tests: the Terraform parsed and its rules checked
 ```
 
 CI also runs `terraform fmt` and `terraform validate` on the root.
+
+## Dependency licences
+
+The `licences` job in CI installs every dependency group and lists the licence each dependency
+declares, direct and transitive, from the installed packages. It fails on a licence outside the
+allowed list that no person has reviewed. A package off the list would be recorded in
+`config/licences.toml`, as kept by a person's decision or as waiting for one; nothing here is, so
+there is no such file yet.
+
+On Dec 6, 2026 it listed 61 Python packages, and none needed a review.
+
+It reads what packages declare, not licence texts; it does not list system libraries, GitHub Actions
+or what a hosted runner brings; and a pass means nothing new needs a look, not that anything is
+owned or cleared.
+
+## Contributing
+
+Changes come in as pull requests. Every commit in one must be signed off under the [Developer
+Certificate of Origin](DCO), version 1.1: its message ends with a line `Signed-off-by: Your Name
+<you@example.com>` that names the commit's author, which `git commit --signoff` adds. The `dco`
+workflow checks each pull request from another person.
+
+A sign-off is your own statement that you wrote the contribution, or otherwise have the right to
+submit it, under this repository's licence, Apache-2.0. It does not transfer ownership: you keep the
+copyright in what you wrote. Neither the line nor the check proves the statement true or the title
+to the work clean. Commits made before this policy carry no sign-off, and none is added after the
+fact.
+
+A pull request's checks do not start on a weekday between 7:00 AM and 5:00 PM in Chicago; they run
+when it is pushed to, or run again, outside those hours.
 
 ## Changelog and license
 
