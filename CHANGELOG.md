@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- **The toolkit, v0.7.1 to v0.8.5.** Every `kds-*` package moves to utils v0.8.5, and the three
+  checks the workflows take from it (hours, licences, sign-offs) move with them, so the project
+  pins one commit of the toolkit. Nothing in this project's code changes for it, and no other
+  locked package moves.
 - **Permitted hours.** Every workflow job starts with the toolkit's hours check (utils v0.8.3) and
   has a timeout, so nothing starts when it could still be running on a weekday between 7:00 AM and
   5:00 PM in Chicago. Dependabot's weekly updates open on Saturday at 6:00 AM, Chicago time.

@@ -293,10 +293,10 @@ dev = [
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "kds-args", git = "https://github.com/iamkevinstreet/utils?subdirectory=args&rev=8613c8c38471e2d87b1946692cdf16b659c00e51" },
-    { name = "kds-logs", git = "https://github.com/iamkevinstreet/utils?subdirectory=logs&rev=8613c8c38471e2d87b1946692cdf16b659c00e51" },
-    { name = "kds-settings", git = "https://github.com/iamkevinstreet/utils?subdirectory=settings&rev=8613c8c38471e2d87b1946692cdf16b659c00e51" },
-    { name = "kds-standards", git = "https://github.com/iamkevinstreet/utils?subdirectory=standards&rev=8613c8c38471e2d87b1946692cdf16b659c00e51" },
+    { name = "kds-args", git = "https://github.com/iamkevinstreet/utils?subdirectory=args&rev=2377aec758c7995a8affabbd64575d6265d4dba8" },
+    { name = "kds-logs", git = "https://github.com/iamkevinstreet/utils?subdirectory=logs&rev=2377aec758c7995a8affabbd64575d6265d4dba8" },
+    { name = "kds-settings", git = "https://github.com/iamkevinstreet/utils?subdirectory=settings&rev=2377aec758c7995a8affabbd64575d6265d4dba8" },
+    { name = "kds-standards", git = "https://github.com/iamkevinstreet/utils?subdirectory=standards&rev=2377aec758c7995a8affabbd64575d6265d4dba8" },
     { name = "mypy", specifier = ">=1.13" },
     { name = "pip-audit", specifier = ">=2.7" },
     { name = "pytest", specifier = ">=8.3" },
@@ -354,13 +354,13 @@ wheels = [
 
 [[package]]
 name = "kds-args"
-version = "0.7.1"
-source = { git = "https://github.com/iamkevinstreet/utils?subdirectory=args&rev=8613c8c38471e2d87b1946692cdf16b659c00e51#8613c8c38471e2d87b1946692cdf16b659c00e51" }
+version = "0.8.5"
+source = { git = "https://github.com/iamkevinstreet/utils?subdirectory=args&rev=2377aec758c7995a8affabbd64575d6265d4dba8#2377aec758c7995a8affabbd64575d6265d4dba8" }
 
 [[package]]
 name = "kds-logs"
-version = "0.7.1"
-source = { git = "https://github.com/iamkevinstreet/utils?subdirectory=logs&rev=8613c8c38471e2d87b1946692cdf16b659c00e51#8613c8c38471e2d87b1946692cdf16b659c00e51" }
+version = "0.8.5"
+source = { git = "https://github.com/iamkevinstreet/utils?subdirectory=logs&rev=2377aec758c7995a8affabbd64575d6265d4dba8#2377aec758c7995a8affabbd64575d6265d4dba8" }
 dependencies = [
     { name = "kds-args" },
     { name = "kds-settings" },
@@ -371,8 +371,8 @@ dependencies = [
 
 [[package]]
 name = "kds-settings"
-version = "0.7.1"
-source = { git = "https://github.com/iamkevinstreet/utils?subdirectory=settings&rev=8613c8c38471e2d87b1946692cdf16b659c00e51#8613c8c38471e2d87b1946692cdf16b659c00e51" }
+version = "0.8.5"
+source = { git = "https://github.com/iamkevinstreet/utils?subdirectory=settings&rev=2377aec758c7995a8affabbd64575d6265d4dba8#2377aec758c7995a8affabbd64575d6265d4dba8" }
 dependencies = [
     { name = "kds-args" },
     { name = "pydantic" },
@@ -381,8 +381,8 @@ dependencies = [
 
 [[package]]
 name = "kds-standards"
-version = "0.7.1"
-source = { git = "https://github.com/iamkevinstreet/utils?subdirectory=standards&rev=8613c8c38471e2d87b1946692cdf16b659c00e51#8613c8c38471e2d87b1946692cdf16b659c00e51" }
+version = "0.8.5"
+source = { git = "https://github.com/iamkevinstreet/utils?subdirectory=standards&rev=2377aec758c7995a8affabbd64575d6265d4dba8#2377aec758c7995a8affabbd64575d6265d4dba8" }
 dependencies = [
     { name = "kds-args" },
 ]

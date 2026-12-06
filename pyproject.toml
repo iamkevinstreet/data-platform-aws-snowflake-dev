@@ -5,7 +5,7 @@
 ########################################################################
 # Author:            Kevin Street
 # Created on:        2026-11-10
-# Last modified on:  2026-11-25
+# Last modified on:  2026-12-06
 #
 # The checks' environment: the tests that read the Terraform without a
 # cloud account, and ruff, mypy and pytest set to the code standard.
@@ -23,10 +23,10 @@ dependencies = []
 
 [dependency-groups]
 dev = [
-  "kds-logs>=0.7.0,<0.8",
-  "kds-args>=0.7.0,<0.8",
-  "kds-settings>=0.7.0,<0.8",
-  "kds-standards>=0.7.0,<0.8",
+  "kds-logs>=0.8.0,<0.9",
+  "kds-args>=0.8.0,<0.9",
+  "kds-settings>=0.8.0,<0.9",
+  "kds-standards>=0.8.0,<0.9",
   "mypy>=1.13",
   "pip-audit>=2.7",
   "pytest>=8.3",
@@ -38,10 +38,10 @@ dev = [
 package = false
 
 [tool.uv.sources]
-kds-args = { git = "https://github.com/iamkevinstreet/utils", subdirectory = "args", rev = "8613c8c38471e2d87b1946692cdf16b659c00e51" }
-kds-logs = { git = "https://github.com/iamkevinstreet/utils", subdirectory = "logs", rev = "8613c8c38471e2d87b1946692cdf16b659c00e51" }
-kds-settings = { git = "https://github.com/iamkevinstreet/utils", subdirectory = "settings", rev = "8613c8c38471e2d87b1946692cdf16b659c00e51" }
-kds-standards = { git = "https://github.com/iamkevinstreet/utils", subdirectory = "standards", rev = "8613c8c38471e2d87b1946692cdf16b659c00e51" }
+kds-args = { git = "https://github.com/iamkevinstreet/utils", subdirectory = "args", rev = "2377aec758c7995a8affabbd64575d6265d4dba8" }
+kds-logs = { git = "https://github.com/iamkevinstreet/utils", subdirectory = "logs", rev = "2377aec758c7995a8affabbd64575d6265d4dba8" }
+kds-settings = { git = "https://github.com/iamkevinstreet/utils", subdirectory = "settings", rev = "2377aec758c7995a8affabbd64575d6265d4dba8" }
+kds-standards = { git = "https://github.com/iamkevinstreet/utils", subdirectory = "standards", rev = "2377aec758c7995a8affabbd64575d6265d4dba8" }
 
 [tool.ruff]
 line-length = 99
