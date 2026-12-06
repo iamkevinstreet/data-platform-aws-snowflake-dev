@@ -29,7 +29,7 @@ Snowflake themselves, and findings that need a compromised developer machine.
 | A role that can do too much | A role and a warehouse per job: loaders write the raw schemas, builders read raw and write the models, readers read the marts; every schema has managed access, so a table's owner cannot grant on it; tests check the Terraform |
 | A personal field seen | The role a project's masking policy lets see one is granted to no one, not even the administrators; a test checks no grant names it |
 | A runaway bill | X-Small warehouses that suspend after a minute idle, and a monthly credit quota that suspends them all |
-| Terraform's own key | Made in AWS CloudShell's home, readable by its owner only, for one service user; never printed, committed or copied; delete the user and the key when the trial ends |
+| Terraform's own key | Made in AWS CloudShell's home, readable by its owner only, for one service user; never printed, committed or copied; delete the user and the key if the platform is torn down ([infra/README.md](infra/README.md)) |
 | Terraform state anyone can read | The account's state bucket is private, versioned and encrypted; no state is committed |
 | A committed secret | gitleaks before every commit and over the whole history in CI; anything that names an account lives in GitHub secrets only |
 | A vulnerable dependency | A lockfile with hashes, `pip-audit` in CI, Dependabot every week for the Actions, the Python checks and the Terraform provider, each update landed only after the whole of CI passes on it |

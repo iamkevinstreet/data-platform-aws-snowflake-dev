@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **SECURITY.md** says to delete Terraform's user and key if the platform is torn down, where it
+  said when the trial ends: the account is paid, and `infra/README.md` gives the teardown.
 - **The toolkit, v0.7.1 to v0.8.5.** Every `kds-*` package moves to utils v0.8.5, and the three
   checks the workflows take from it (hours, licences, sign-offs) move with them, so the project
   pins one commit of the toolkit. Nothing in this project's code changes for it, and no other
